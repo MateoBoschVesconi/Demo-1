@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mateo Bosch Vesconi | Curriculum Vitae</title>
+    <meta name="description" content="CV de Mateo Bosch Vesconi, estudiante de la UTN y programador web apasionado.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="blob-c">
+        <div class="shape-blob"></div>
+        <div class="shape-blob one"></div>
+        <div class="shape-blob two"></div>
+    </div>
+
+    <main class="container">
+        <header class="hero-section">
+            <div class="profile-header">
+                <h1 id="name">Mateo Bosch Vesconi</h1>
+                <p class="tagline">Apasionado en la programación web</p>
+            </div>
+            <div class="bio-card">
+                <p>Estudiante de la <strong>Universidad Tecnológica Nacional (UTN)</strong>. Enfocado en crear experiencias web modernas, eficientes y visualmente impactantes.</p>
+                <a href="#contacto" class="btn-primary" id="contact-btn">Contactar conmigo</a>
+            </div>
+        </header>
+
+        <section class="skills-section">
+            <h2>Habilidades Core</h2>
+            <div class="skills-grid">
+                <div class="skill-tag">HTML5</div>
+                <div class="skill-tag">CSS3</div>
+                <div class="skill-tag">JavaScript</div>
+                <div class="skill-tag">React</div>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <h2>Mis Proyectos</h2>
+            <div class="projects-grid">
+                <!-- Seccion para ubicar proyectos -->
+                <div class="project-card">
+                    <div class="project-img-placeholder"></div>
+                    <h3>Próximo Proyecto</h3>
+                    <p>Espacio reservado para una aplicación innovadora.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-img-placeholder"></div>
+                    <h3>Próximo Proyecto</h3>
+                    <p>Espacio reservado para una aplicación innovadora.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contacto">
+            <div class="contact-footer">
+                <h2>¿Hablamos?</h2>
+                <p>Siempre estoy abierto a nuevas oportunidades y colaboraciones.</p>
+                <div class="contact-links">
+                    <a href="mailto:mateo@example.com" class="contact-item">Email</a>
+                    <a href="#" class="contact-item">LinkedIn</a>
+                    <a href="#" class="contact-item">GitHub</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Subtle micro-interaction for the buttons
+        document.querySelectorAll('.btn-primary, .contact-item').forEach(button => {
+            button.addEventListener('mouseenter', () => {
+                button.style.transform = 'scale(1.05) translateY(-2px)';
+            });
+            button.addEventListener('mouseleave', () => {
+                button.style.transform = 'scale(1) translateY(0)';
+            });
+        });
+    </script>
+</body>
+</html>
